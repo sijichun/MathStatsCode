@@ -6,8 +6,7 @@ set obs 1000
 // 参数
 scalar c=3
 // 计算lambda和M
-scalar pi=3.1415926
-scalar temp_cons=sqrt(2*pi)*(1-normal(c))
+scalar temp_cons=sqrt(2*_pi)*(1-normal(c))
 // 最优lambda
 scalar lam=(c+sqrt(c^2+4))/2
 scalar M=(exp(lam^2/2-lam*c-log(lam)))/temp_cons
