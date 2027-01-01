@@ -23,8 +23,7 @@ quietly{
   by `_byvars': gen `rect'=`rat'/`num'
   // 调整小样本误差，即减去柱子最上面小三角的面积
   gen `delta'=`rat'/2 if `rank'==1
-  by `_byvars': replace `delta'=/*
-          */  `rat'[_n]-`rat'[_n-1] if `rank'>1
+  by `_byvars': replace `delta' =  `rat'[_n]-`rat'[_n-1] if `rank'>1
   replace `rect'=`rect'-`delta'/`num'/2
   //最终的指数
   egen `B'=total(`rect'), by(`_byvars')

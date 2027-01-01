@@ -50,6 +50,6 @@ gen u=rnormal()
 gen x1=z+rnormal()+u
 gen x2=z+0.5*rnormal()
 gen y=2+x1+x2+u
-// compare it with ivregress commmand
+// compare it with ivregress command
 ivregress 2sls y (x1=z) x2
 twosls y, endo(x1) instru(z) control(x2)
