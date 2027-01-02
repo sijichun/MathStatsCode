@@ -2,6 +2,11 @@
 
 该项目中主要包含上海对外经贸大学司继春《数理统计》课程以及《随机过程》的相关代码，主要包括讲义中的示意性代码（Stata），以及在 Jupyter 中使用 Stata 的教学 Notebook 和 Python 语言的教学/作业参考 Notebook。
 
+图书主页：
+
+* 中文图书主页：[《计量经济学的概率统计基础》](http://www.sijichun.pro/Books/MathStats.html)
+* 英文图书主页：[English](http://www.sijichun.pro/Books/MathStats/en/)
+
 仓库结构：
 
 ```
